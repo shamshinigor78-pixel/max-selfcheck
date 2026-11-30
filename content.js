@@ -212,6 +212,7 @@ window.CONTENT = {
             "caption": ""
           }
         ],
+        "layout": "carousel",
         "_bg": "",
         "_txtColor": "",
         "_pad": "",
