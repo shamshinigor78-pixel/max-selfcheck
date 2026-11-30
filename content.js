@@ -3,16 +3,19 @@ window.CONTENT = {
   "schema": "v20",
   "theme": {
     "preset": "nordic_sage",
-    "btnStyle": "",
-    "cardStyle": "",
-    "fontFamily": "",
+    "btnStyle": "rounded",
+    "cardStyle": "soft_shadow",
+    "fontFamily": "system",
     "modalStyle": "sheet",
-    "appStyle": "apple_glass",
+    "appStyle": "classic",
     "darkMode": "off",
-    "primary": "#74a88e",
+    "primary": "#3f6e52",
     "tg": "#229ed9",
     "wa": "#25d366",
-    "btnAlign": "full"
+    "btnAlign": "full",
+    "hColor": "#1F2622",
+    "pColor": "#2E3631",
+    "fontScale": "normal"
   },
   "settings": {
     "osteoThreshold": 30,
@@ -227,16 +230,16 @@ window.CONTENT = {
             "city": "Москва",
             "title": "м. Китай-город",
             "text": "Уютный кабинет в тихом центре.",
-            "price": "8 000 ₽",
-            "img": "loc_1.jpg",
+            "price": "",
+            "img": "",
             "mapLink": "https://yandex.ru/maps/?text=Москва%2C%20Старосадский%20переулок%2C%206%2F12с1"
           },
           {
             "city": "Москва",
             "title": "м. Сокольники",
             "text": "Удобная локация. Зеленая зона, парковка рядом.",
-            "price": "8 000 ₽",
-            "img": "loc_2.jpg",
+            "price": "",
+            "img": "",
             "mapLink": "https://yandex.ru/maps/?text=Москва%2C%20улица%20Егерская%2C%203"
           }
         ],
