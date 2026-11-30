@@ -38,9 +38,9 @@ window.CONTENT = {
     "maxBotUrl": ""
   },
   "links": {
-    "site": "https://shamshinigor78-pixel.github.io/max-selfcheck",
+    "site": "https://igor-shamshin.ru",
     "images": "https://shamshinigor78-pixel.github.io/max-selfcheck/images/",
-    "landing": "landing.html",
+    "landing": "https://igor-shamshin.ru",
     "privacy": "privacy.html",
     "max": "https://max.ru/u/f9LHodD0cOKURlHDRtUfjZup0IItlxso6uYJw2xxB5VAO50X9VtVScPTXkc",
     "tg": "https://t.me/+79951149954",
