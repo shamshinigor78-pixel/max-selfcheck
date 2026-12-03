@@ -256,7 +256,7 @@ body.app-bento_glow .action-block, body.app-bento_glow .btn.answer { border-radi
       if (LINKS.phone) addLinkBtn(cb, TEXT.btnCall || "Позвонить", LINKS.phone.startsWith("tel:") ? LINKS.phone : "tel:" + LINKS.phone, "#555");
       if (TEXT.callNote) { const nt = el("p", "hint", TEXT.callNote); nt.style.marginTop = "8px"; cb.appendChild(nt); }
       ra.appendChild(cb);
-      if (LINKS.landing) { const mb = el("div", "action-block"); mb.appendChild(el("div", "action-title", TEXT.methodTitle || "Узнать о методике")); addLinkBtn(mb, TEXT.methodBtn || "Подробнее на сайте", LINKS.landing, C.theme?.primary); ra.appendChild(mb); }
+if (LINKS.landing || LINKS.site) { const mb = el("div", "action-block"); mb.appendChild(el("div", "action-title", TEXT.methodTitle || "Узнать о методике")); const homeUrl = (LINKS.landing && LINKS.landing.startsWith("http")) ? LINKS.landing : (LINKS.site || "https://igor-shamshin.ru"); addLinkBtn(mb, TEXT.methodBtn || "Подробнее на сайте", homeUrl, C.theme?.primary); ra.appendChild(mb); }
       sendGoal("test_finish");
 showScreen("result");
     }
