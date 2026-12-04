@@ -10,11 +10,11 @@ body.theme-dark { color-scheme:dark; --bg:#1c1e1b; --bg-main:#1c1e1b; --fg:#e8e6
 @media (prefers-color-scheme: dark) { body.theme-auto { color-scheme:dark; --bg:#1c1e1b; --bg-main:#1c1e1b; --fg:#e8e6e2; --muted:#9a9890; --accent:#7ab88f; --accent-soft:#253028; --border:#33342f; --card-bg:#24262a; } }
 body { background:var(--bg); color:var(--fg); min-height:100vh; display:flex; justify-content:center; }
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;}
-#app { width:100%; max-width:520px; padding:24px 20px 40px; } .screen { display:none; flex-direction:column; } .screen.active { display:flex; animation:fadeTest 0.28s ease; }
+#app { width: 100%; max-width: 620px; padding: 14px 18px 28px; } .screen { display: none; flex-direction: column; } .screen.active { display: flex; animation: fadeTest 0.25s ease; }
 @keyframes fadeTest { from{opacity:0;transform:translateY(8px);} to{opacity:1;transform:translateY(0);} }
-.logo,.result-icon { font-size:4rem; text-align:center; margin:20px 0 10px; } h1 { font-size:1.85rem; text-align:center; margin-bottom:12px; }
-.subtitle,.verdict { text-align:center; color:var(--muted); margin-bottom:16px; }
-.badge { align-self:center; background:var(--accent-soft); color:var(--accent); padding:6px 14px; border-radius:20px; font-size:0.85rem; font-weight:700; margin-bottom:20px; }
+.logo, .result-icon { font-size: 2.8rem; text-align: center; margin: 8px 0 6px; } h1 { font-size: 1.45rem; text-align: center; margin-bottom: 8px; line-height: 1.25; }
+.subtitle, .verdict { text-align: center; color: var(--muted); margin-bottom: 12px; }
+.badge { align-self: center; background: var(--accent-soft); color: var(--accent); padding: 5px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 700; margin-bottom: 12px; }
 .hint { text-align:center; color:var(--muted); font-size:0.875rem; margin-top:20px; }
 .btn { display:flex; align-items:center; justify-content:center; width:100%; min-height:3rem; padding:16px; border:none; border-radius:var(--btn-radius); font-size:1.05rem; font-weight:600; text-decoration:none; cursor:pointer; transition:0.2s; }
 .btn.primary { background:var(--accent);color:#fff; }
