@@ -107,7 +107,7 @@ body.app-bento_glow .action-block, body.app-bento_glow .btn.answer { border-radi
     function showResult() {
       const r = evaluate(), ra = $("#result-actions"), isCheckup = TEXT.resultStyle === "checkup"; ra.textContent = "";
       const pKeys = Object.keys(TEXT.profiles || {}), pIdx = pKeys.indexOf(r.profile);
-      const pNum = String(pIdx >= 0 ? pIdx + 1 : pKeys.length + 1).padStart(2, "0"), sid = pNum + "-" + Math.floor(10 + Math.random() * 89);
+      const pNum = String(pIdx >= 0 ? pIdx + 1 : pKeys.length + 1).padStart(2, "0"), sid = pNum + "-" + String(Math.min(99, Math.max(10, r.pct))).padStart(2, "0") + "-" + (C.settings?.testTypeCode || "G");
       let bodyTxt = "";
       if (r.outcome === "normal") { $("#result-icon").textContent = "✅"; $("#result-title").textContent = TEXT.normalTitle || "Отличный баланс!"; $("#verdict").textContent = TEXT.normalVerdict || "Серьёзных сигналов нет"; bodyTxt = TEXT.normalBody || ""; }
       else if (r.outcome === "osteo") { $("#result-icon").textContent = "🌿"; $("#result-title").textContent = TEXT.osteoTitle || "Есть зоны напряжения"; $("#verdict").textContent = TEXT.osteoVerdict || "Фасциальная система просит внимания"; bodyTxt = TEXT.osteoBody || ""; }
