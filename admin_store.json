@@ -1,6 +1,6 @@
 {
   "version": "21.0",
-  "updatedAt": "2026-12-20T17:16:39.809Z",
+  "updatedAt": "2026-12-20T17:18:05.440Z",
   "projects": [
     {
       "id": "proj_1796647318170",
@@ -1260,7 +1260,7 @@
           "phoneText": "+7 (995) 114-99-54"
         },
         "analytics": {
-          "yandexMetrika": "",
+          "yandexMetrika": "114853618",
           "googleAnalytics": ""
         },
         "seo": {
@@ -2323,7 +2323,7 @@
     "adminCurrentProject": "proj_1794304312085",
     "osteo_test_done": "1",
     "previewMode": "tablet",
-    "osteo_saved_code": "01-82-A",
+    "osteo_saved_code": "01-84-A",
     "osteo_last_score": "4",
     "adminUiMode": "pro",
     "siteBuilderCurId": "proj_1795526831374",
