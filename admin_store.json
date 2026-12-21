@@ -1,6 +1,6 @@
 {
   "version": "21.0",
-  "updatedAt": "2026-12-21T21:39:46.903Z",
+  "updatedAt": "2026-12-21T21:39:55.069Z",
   "projects": [
     {
       "id": "proj_1796647318170",
@@ -1226,7 +1226,8 @@
               "showEyes": true
             }
           },
-          "customHeroes": []
+          "customHeroes": [],
+          "holidayMode": "preview"
         },
         "settings": {
           "osteoThreshold": 30,
